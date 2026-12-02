@@ -1,4 +1,13 @@
-const math = require('./intro.js')
+// const os = require('os')
+// const user = os.userInfo()
+// // console.log(user)
 
-console.log(math.Add(6,9));
-console.log(math.Sub(9,8));
+// console.log(`The system uptime is ${os.uptime()} seconds`)
+
+const http = require('http')
+
+const server = http.createServer((req,res)=>{
+    res.write( 'Welcome to Dev Kim Server');
+    res.end();
+})
+server.listen(3000)
